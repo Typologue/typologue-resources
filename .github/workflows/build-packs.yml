@@ -3,7 +3,7 @@ name: Build and Publish Typologue Language Packs
 on:
   push:
     branches: [main, draft]
-    tags: ["pack-r*"]
+    tags: ["*"]
   pull_request:
     branches: [main, draft]
   workflow_dispatch:
@@ -18,12 +18,12 @@ on:
           - expanded
           - all
       publish_release:
-        description: "Publish built .typopack archives and SHA256SUMS to GitHub Releases"
+        description: "Publish built .typopack archives, LFS models, and SHA256SUMS to GitHub Releases"
         required: false
         default: false
         type: boolean
       release_tag:
-        description: "Release tag when publish_release is true (e.g. pack-r37)"
+        description: "Release tag when publish_release is true (e.g. v0.1.0 or pack-r37)"
         required: false
         default: ""
         type: string
@@ -60,15 +60,16 @@ jobs:
           python3 -m unittest discover -s scripts -p "test_*.py" -v
 
   build-packs:
-    name: Build Language Packs (.typopack)
+    name: Build Language Packs (.typopack) and Release Assets
     needs: verify-scripts
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/pack-r')
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')
     runs-on: ubuntu-22.04
     steps:
       - name: Checkout resources repository
         uses: actions/checkout@v4
         with:
           lfs: true
+          fetch-depth: 0
 
       - name: Install Linux pack synthesis tools
         run: |
@@ -96,7 +97,7 @@ jobs:
       - name: Fetch and verify pinned upstream public sources
         run: python3 scripts/fetch.py
 
-      - name: Build and archive selected .typopack tiers
+      - name: Build and archive selected .typopack tiers and stage LFS models
         env:
           INPUT_TIER: ${{ github.event_name == 'workflow_dispatch' && inputs.tier || 'all' }}
         run: |
@@ -109,20 +110,39 @@ jobs:
             python3 scripts/build_pack.py --full --output language-packs/builds/multilingual/expanded-ci
             python3 scripts/archive_pack.py language-packs/builds/multilingual/expanded-ci release-assets/typologue-expanded.typopack
           fi
-          (cd release-assets && sha256sum *.typopack > SHA256SUMS)
+          for model in translation-models/*/*.tar speech-models/*/*.tar; do
+            if [ -f "$model" ]; then
+              cp -v "$model" "release-assets/$(basename "$model")"
+            fi
+          done
+          (cd release-assets && sha256sum *.typopack *.tar > SHA256SUMS)
           cat release-assets/SHA256SUMS
 
-      - name: Upload built .typopack artifacts
+      - name: Upload built release artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: typologue-language-packs-${{ github.run_number }}
+          name: typologue-resources-${{ github.run_number }}
           path: release-assets/*
           if-no-files-found: error
 
+      - name: Extract release description from git tag or commit message
+        if: startsWith(github.ref, 'refs/tags/') || (github.event_name == 'workflow_dispatch' && inputs.publish_release == true && inputs.release_tag != '')
+        env:
+          RELEASE_TAG: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || inputs.release_tag }}
+        run: |
+          TAG_MSG="$(git tag -l --format='%(contents)' "$RELEASE_TAG" | sed '/^[[:space:]]*$/d')"
+          if [ -n "$TAG_MSG" ]; then
+            git tag -l --format='%(contents)' "$RELEASE_TAG" > RELEASE_NOTES.md
+          else
+            git log -1 --format='%B' > RELEASE_NOTES.md
+          fi
+          cat RELEASE_NOTES.md
+
       - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/pack-r') || (github.event_name == 'workflow_dispatch' && inputs.publish_release == true && inputs.release_tag != '')
+        if: startsWith(github.ref, 'refs/tags/') || (github.event_name == 'workflow_dispatch' && inputs.publish_release == true && inputs.release_tag != '')
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ startsWith(github.ref, 'refs/tags/pack-r') && github.ref_name || inputs.release_tag }}
-          generate_release_notes: true
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || inputs.release_tag }}
+          name: Typologue Resources ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || inputs.release_tag }}
+          body_path: RELEASE_NOTES.md
           files: release-assets/*
