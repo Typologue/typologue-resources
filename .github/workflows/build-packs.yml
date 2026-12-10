@@ -37,7 +37,8 @@ concurrency:
 
 env:
   PYTHON_VERSION: "3.12"
-  PIPER_TTS_VERSION: "1.4.0"
+  PIPER_TTS_VERSION: "1.4.2"
+  PATHVALIDATE_VERSION: "3.3.1"
 
 jobs:
   verify-scripts:
@@ -85,7 +86,9 @@ jobs:
       - name: Install pinned Piper TTS runtime (${{ env.PIPER_TTS_VERSION }})
         run: |
           python3 -m venv "$RUNNER_TEMP/piper-runtime"
-          "$RUNNER_TEMP/piper-runtime/bin/pip" install --no-cache-dir "piper-tts==${PIPER_TTS_VERSION}"
+          "$RUNNER_TEMP/piper-runtime/bin/pip" install --no-cache-dir \
+            "piper-tts==${PIPER_TTS_VERSION}" "pathvalidate==${PATHVALIDATE_VERSION}"
+          "$RUNNER_TEMP/piper-runtime/bin/piper" --help > /dev/null
           echo "TYPOLOGUE_PIPER=$RUNNER_TEMP/piper-runtime/bin/piper" >> "$GITHUB_ENV"
 
       - name: Cache fetched upstream sources
@@ -107,7 +110,11 @@ jobs:
             python3 scripts/archive_pack.py language-packs/builds/multilingual/starter-ci release-assets/typologue-starter.typopack
           fi
           if [ "$INPUT_TIER" = "expanded" ] || [ "$INPUT_TIER" = "all" ]; then
-            python3 scripts/build_pack.py --full --output language-packs/builds/multilingual/expanded-ci
+            REUSE_FLAG=()
+            if [ -d language-packs/builds/multilingual/starter-ci ]; then
+              REUSE_FLAG=(--reuse-voices-from language-packs/builds/multilingual/starter-ci)
+            fi
+            python3 scripts/build_pack.py --full "${REUSE_FLAG[@]}" --output language-packs/builds/multilingual/expanded-ci
             python3 scripts/archive_pack.py language-packs/builds/multilingual/expanded-ci release-assets/typologue-expanded.typopack
           fi
           for model in translation-models/*/*.tar speech-models/*/*.tar; do
