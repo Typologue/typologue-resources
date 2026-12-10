@@ -9,7 +9,7 @@ These UTF-8 text fixtures preserve the complete Aozora Bunko source files, inclu
 
 The mockups show an excerpt rather than the entire work. Source quotations omit ruby markup in their base text, and source readings are available separately. The brief summary, Chinese and English translations, grammar explanations, and sample note are editorial design fixtures based on these excerpts. Timings, storage sizes, and import states illustrate the interface.
 
-The Linux 0.1.4 pack compiler also imports both complete files for practice. It keeps these fixture files intact and creates a separately checksummed work payload with normalized source text, chapter and paragraph boundaries, sentence rows, and typing units. [Compiled format and verification](../../docs/12_Draft_Application_and_Language_Packs.md#complete-source-works-and-saved-portions)
+The Linux 0.1.4 pack compiler also imports both complete files for practice. It keeps these fixture files intact and creates a separately checksummed work payload with normalized source text, chapter and paragraph boundaries, sentence rows, and typing units. Compiled format and verification (`typologue-docs: content/design/architecture/runtime-and-language-packs.md#complete-source-works-and-saved-portions`)
 
 The related location expressions in the language-elements mockup follow the [Japan Foundation Irodori grammar reference](https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf#page=23). They are presented as related terms. The occurrence of ここ in the passage comes from *The Cat Office*.
 
