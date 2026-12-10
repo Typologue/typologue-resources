@@ -1,0 +1,1880 @@
+[
+  {
+    "id": "voa-level-1-lesson-1",
+    "revision": 1,
+    "target": "en",
+    "title": "Lesson 1: Welcome!",
+    "author": "VOA Learning English",
+    "source": "voa-lesson-1",
+    "level": "Beginner",
+    "sentences": [
+      {
+        "text": "Hi!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "嗨！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Are you Anna?",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "你是安娜吗？"
+        },
+        "grammar": [
+          {
+            "form": "Are you + name?",
+            "source": "editorial",
+            "anchor": [
+              0,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "确认对方的名字时，可以把 are 放在主语 you 前面。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Yes!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hi there!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "你好！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Are you Pete?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "你是皮特吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am Pete.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "我是皮特。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Nice to meet you.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "很高兴认识你。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Let's try that again.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我们再来一次吧。"
+        },
+        "grammar": [
+          {
+            "form": "Let's + verb",
+            "source": "editorial",
+            "anchor": [
+              0,
+              3
+            ],
+            "explanation": {
+              "zh-CN": "Let's 是 let us 的缩写。Let's 加动词原形，表示提议一起做某事。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "I'm Anna.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我是安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Nice to meet you.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "很高兴认识你。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I'm Pete.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "我是皮特。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "\"Anna\" Is that A-N-A?",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "“安娜”，是拼作 A-N-A 吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "No.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "不是。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "A-N-N-A",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "是 A-N-N-A。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Well, Anna with two \"n's\" ... Welcome to ... 1400 Irving Street!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "好吧，是有两个 n 的安娜……欢迎来到……欧文街 1400 号！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "My new apartment!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我的新公寓！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Yes!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "太好了！"
+        },
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "Anna meets Pete outside her new apartment, introduces herself and spells her name.",
+      "translations": {
+        "zh-CN": "安娜在新公寓外遇见皮特，向他介绍自己，并拼出了自己的名字。"
+      }
+    }
+  },
+  {
+    "id": "voa-level-1-lesson-2",
+    "revision": 1,
+    "target": "en",
+    "title": "Lesson 2: Hello, I'm Anna!",
+    "author": "VOA Learning English",
+    "source": "voa-lesson-2",
+    "level": "Beginner",
+    "sentences": [
+      {
+        "text": "Hey, Pete!",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "嘿，皮特！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Who's your friend?",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "你的朋友是谁？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "She is Anna.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "她是安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "She is new to D.C.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "她刚来华盛顿特区。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Where are you from?",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "你来自哪里？"
+        },
+        "grammar": [
+          {
+            "form": "Where are you from?",
+            "source": "editorial",
+            "anchor": [
+              0,
+              7
+            ],
+            "explanation": {
+              "zh-CN": "询问来处时，where 放在句首，from 留在句尾。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "I am from a small town.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我来自一个小镇。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Well, welcome to D.C.",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "那就欢迎你来华盛顿特区。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Thank you.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "谢谢。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am Jonathan.",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "我是乔纳森。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am in apartment B4.",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "我住在 B4 号公寓。"
+        },
+        "grammar": [
+          {
+            "form": "in + apartment",
+            "source": "editorial",
+            "anchor": [
+              4,
+              9
+            ],
+            "explanation": {
+              "zh-CN": "in 表示所在的位置，这里用来告诉对方自己住在哪一户。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "I am in apartment C2.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我住在 C2 号公寓。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Marsha is my roommate.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎是我的室友。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I know Marsha.",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "我认识玛莎。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "She is nice.",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "她人很好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "And I am in Apartment D7.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "我住在 D7 号公寓。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I have to go now.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "我现在得走了。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Remember to call Marsha at work.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "记得打电话给还在上班的玛莎。"
+        },
+        "grammar": [
+          {
+            "form": "remember to + verb",
+            "source": "editorial",
+            "anchor": [
+              0,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "remember to 后接动词原形，提醒对方记得去做一件事。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Tell her you're here.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "告诉她你已经到了。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Right, thanks, Pete.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "好的，谢谢你，皮特。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Nice to meet you!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "很高兴认识你！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "You too, Bye.",
+        "speaker": "Jonathan",
+        "translations": {
+          "zh-CN": "我也是，再见。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Apartment C2, here I come!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "C2 号公寓，我来啦！"
+        },
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "Pete introduces Anna to Jonathan, and the new neighbors tell each other where they live.",
+      "translations": {
+        "zh-CN": "皮特把安娜介绍给乔纳森，几位新邻居互相告诉对方自己住在哪一户。"
+      }
+    }
+  },
+  {
+    "id": "voa-level-1-lesson-3",
+    "revision": 1,
+    "target": "en",
+    "title": "Lesson 3: I'm Here!",
+    "author": "VOA Learning English",
+    "source": "voa-lesson-3",
+    "level": "Beginner",
+    "sentences": [
+      {
+        "text": "I am in my new apartment!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我在新公寓里啦！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Great!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "太好了！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I live with Marsha.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我和玛莎住在一起。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "We're roommates.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我们是室友。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I want to cook dinner.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我想做晚饭。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hmmm.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "嗯。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Is there a supermarket near here?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这附近有超市吗？"
+        },
+        "grammar": [
+          {
+            "form": "Is there + noun?",
+            "source": "editorial",
+            "anchor": [
+              0,
+              7
+            ],
+            "explanation": {
+              "zh-CN": "问某地有没有某物时，可以用 Is there 加单数名词。这里用 near here 把范围限定在附近。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Marsha knows.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎知道。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Marsha's work number is 555-8986.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎上班的地方电话是 555-8986。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hello.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "喂，你好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hello.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "喂，你好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Is this Marsha?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "是玛莎吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is Anna.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我是安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am sorry.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "对不起。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "You have the wrong number.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "你打错电话了。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Is this 555-8986?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这是 555-8986 吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "No.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "不是。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is 555-8689.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "这是 555-8689。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Excuse me!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "不好意思！"
+        },
+        "grammar": [
+          {
+            "form": "Excuse me",
+            "source": "editorial",
+            "anchor": [
+              0,
+              3
+            ],
+            "explanation": {
+              "zh-CN": "安娜发现自己打错电话后，用 Excuse me 向对方表示歉意。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Okay.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "'Bye.",
+        "speaker": "Man",
+        "translations": {
+          "zh-CN": "再见。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "One more time.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "再打一次。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "555-8986.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "555-8986。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Please be Marsha.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "拜托，一定要是玛莎接电话。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hello.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "喂，你好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is Marsha.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "我是玛莎。"
+        },
+        "grammar": [
+          {
+            "form": "This is + name",
+            "source": "editorial",
+            "anchor": [
+              0,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "接电话时，可以用 This is 加自己的名字来表明身份。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Yes, Marsha.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对，玛莎。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I want to cook dinner.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我想做晚饭。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Excuse me?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "什么？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Anna?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "安娜？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Is that you?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "是你吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh, yes.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦，对。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am here!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我在这儿呢！"
+        },
+        "grammar": [
+          {
+            "form": "be + here / there",
+            "source": "editorial",
+            "anchor": [
+              2,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "here 表示说话人所在的地方，安娜在电话里用 I am here 指自己就在这儿。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Good.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "You are there.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "你在那儿。"
+        },
+        "grammar": [
+          {
+            "form": "be + here / there",
+            "source": "editorial",
+            "anchor": [
+              2,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "there 指离说话人较远的地方。玛莎不在公寓，所以她说安娜在那儿。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "I want to find a supermarket.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我想找一家超市。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh, okay.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "哦，好。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "The supermarket is at 1500 Irving Street.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "超市在欧文街 1500 号。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is near the apartment.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "它就在公寓附近。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Great!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "太好了！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Goodbye!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "再见！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Goodbye, Anna.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "再见，安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "There is a big supermarket on our street.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我们这条街上有一家大超市。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "And Marsha says I am a good cook!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎还说我厨艺不错呢！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Until next time!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "下次见！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Bye!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "再见！"
+        },
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "Anna wants to cook dinner in her new apartment and calls her roommate Marsha to find a nearby supermarket.",
+      "translations": {
+        "zh-CN": "安娜想在新公寓做晚饭，于是打电话给室友玛莎，问她附近哪里有超市。"
+      }
+    }
+  },
+  {
+    "id": "voa-level-1-lesson-4",
+    "revision": 1,
+    "target": "en",
+    "title": "Lesson 4: What Is It?",
+    "author": "VOA Learning English",
+    "source": "voa-lesson-4",
+    "level": "Beginner",
+    "sentences": [
+      {
+        "text": "Pete, hi!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特，你好！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hi, we are here!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "嗨，我们到了！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hi, Anna!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "嗨，安娜！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hi, Marsha!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "嗨，玛莎！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hi!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "你好！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "How are you two?",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "你们俩好吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am great!",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "我好极了！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "You know, Pete, I am new to D.C.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特，你知道，我刚到华盛顿特区。"
+        },
+        "grammar": [
+          {
+            "form": "be new to + place",
+            "source": "editorial",
+            "anchor": [
+              10,
+              20
+            ],
+            "explanation": {
+              "zh-CN": "be new to 后接地点，表示刚到那里，对当地还不熟悉。这里安娜用 am 和主语 I 搭配。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "The city is big.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这座城市很大。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Yeah.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "是啊。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "But you learn a little more every day.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "不过你每天都会多了解这里一点。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "How's the new apartment?",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "新公寓怎么样？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "The new apartment is great!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "新公寓很棒！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Let's get coffee!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "去喝咖啡吧！"
+        },
+        "grammar": [
+          {
+            "form": "Let's + verb",
+            "source": "editorial",
+            "anchor": [
+              0,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "Let's 后面接动词原形，表示提议一起做某事。get coffee 在这里是相约去喝咖啡。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Anna, do you have a pen?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "安娜，你有笔吗？"
+        },
+        "grammar": [
+          {
+            "form": "Do you have + noun?",
+            "source": "editorial",
+            "anchor": [
+              3,
+              12
+            ],
+            "explanation": {
+              "zh-CN": "询问对方有没有某物，可以用 Do you have 加名词。这里 a pen 是指一支笔。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Yes.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "有。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I have a pen in my bag.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我包里有一支笔。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I have a ...",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我有一……"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is not a pen.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "那不是笔。"
+        },
+        "grammar": [
+          {
+            "form": "It is not + noun",
+            "source": "editorial",
+            "anchor": [
+              0,
+              9
+            ],
+            "explanation": {
+              "zh-CN": "用 It is not 加名词来否定对刚提到的物品的判断。这里皮特指出安娜拿出来的东西不是笔。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "It is a book.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "那是一本书。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is a big book.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "那是一本很大的书。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Yes.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Yes it is, Pete.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对，皮特，是一本书。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I know I have a pen, though...",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "不过我知道我带了笔的……"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I have a ...",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我有一……"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is not a pen, Anna ... a toy?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "安娜，那不是笔……是个玩具吗？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I have a ...",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我有一……"
+        },
+        "grammar": []
+      },
+      {
+        "text": "And it is a pillow!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "这回是个枕头！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete, Marsha, I know I have a pen.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特，玛莎，我肯定带了笔。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Anna, it is a map.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "安娜，那是张地图。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Why do you have a map of the world?",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "你怎么还带了张世界地图？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete, Marsha.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特，玛莎。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Now I know I have a pen.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这下我知道自己带了笔。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "And now you have a lamp.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "这回你又拿出一盏灯。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Anna.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I have a pen!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我有笔！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Let's get coffee!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "去喝咖啡吧！"
+        },
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "Before going for coffee with Pete and Marsha, Anna looks for a pen in her bag and keeps pulling out other things.",
+      "translations": {
+        "zh-CN": "和皮特、玛莎去喝咖啡之前，安娜在包里找一支笔，却接连掏出别的东西。"
+      }
+    }
+  },
+  {
+    "id": "voa-level-1-lesson-5",
+    "revision": 1,
+    "target": "en",
+    "title": "Lesson 5: Where Are You?",
+    "author": "VOA Learning English",
+    "source": "voa-lesson-5",
+    "level": "Beginner",
+    "sentences": [
+      {
+        "text": "Hello, everyone!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "大家好！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Today my friend Marsha is at her friend's house.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "今天我的朋友玛莎在她朋友家。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "She says it is beautiful.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "她说那栋房子很漂亮。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I want to see this house!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我想去看看这栋房子！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Here we are!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我们到了！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Marsha, I am in the kitchen!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎，我在厨房里！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is a beautiful kitchen!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这个厨房真漂亮！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is beautiful.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "确实很漂亮。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "We cook in the kitchen.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "我们在厨房里做饭。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I eat in the kitchen.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我在厨房里吃饭。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "We relax in the living room.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "我们在客厅里休息。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I relax in the living room.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我在客厅里休息。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Marsha, let's go upstairs!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎，我们上楼吧！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Anna?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "安娜？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Where are you?",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "你在哪儿？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Marsha, I am in the bathroom!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "玛莎，我在浴室里！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I wash in the bathroom.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我在浴室里洗漱。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I am in the bedroom.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "我在卧室里。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "We sleep in the bedroom.",
+        "speaker": "Marsha",
+        "translations": {
+          "zh-CN": "我们在卧室里睡觉。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I sleep in the bedroom!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我在卧室里睡觉！"
+        },
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "Anna visits Marsha at a friend's house and they talk about the rooms and what people do in them.",
+      "translations": {
+        "zh-CN": "安娜去玛莎的朋友家找她，两人边参观边聊各个房间和通常在里面做的事。"
+      }
+    }
+  },
+  {
+    "id": "voa-level-1-lesson-6",
+    "revision": 1,
+    "target": "en",
+    "title": "Lesson 6: Where Is the Gym?",
+    "author": "VOA Learning English",
+    "source": "voa-lesson-6",
+    "level": "Beginner",
+    "sentences": [
+      {
+        "text": "Hi there!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "你好！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I'm Anna and I live in Washington, D.C.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我是安娜，住在华盛顿特区。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Every day I learn more about this great city.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "我每天都能对这座很棒的城市多了解一点。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "People in Washington like to work out!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "华盛顿的人喜欢锻炼！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh, hi, Pete.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦，你好，皮特。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "How's it going?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "最近怎么样？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hi, Anna.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "你好，安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It's going great.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "挺好的。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "How's it going with you?",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "你最近怎么样？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Things are awesome!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "好极了！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete, I want to work out.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特，我想锻炼一下。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Where is the gym?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "健身房在哪儿？"
+        },
+        "grammar": [
+          {
+            "form": "Where is ...?",
+            "source": "editorial",
+            "anchor": [
+              0,
+              3
+            ],
+            "explanation": {
+              "zh-CN": "用 Where is 加地点名称，询问某个地点在哪里。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "The gym is across from the lounge.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "健身房在休息室对面。"
+        },
+        "grammar": [
+          {
+            "form": "across from",
+            "source": "editorial",
+            "anchor": [
+              6,
+              9
+            ],
+            "explanation": {
+              "zh-CN": "across from 表示在某物或某个地点的对面。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "It's next to the mailroom.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "就在邮件收发室旁边。"
+        },
+        "grammar": [
+          {
+            "form": "next to",
+            "source": "editorial",
+            "anchor": [
+              2,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "next to 表示紧邻某个地点。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Go that way.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "往那边走。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Thanks, Pete!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "谢谢，皮特！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "No, Anna!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "不，安娜！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Not that way!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "不是那边！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Go that way!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "往那边走！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Oh, Pete.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "哦，皮特。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is not the gym.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这里不是健身房。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "That's right, Anna.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "对，安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is the mailroom.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "这里是邮件收发室。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "The gym is across from … what?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "健身房在……什么地方的对面？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "The gym is across from the lounge.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "健身房在休息室对面。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Across from the lounge.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "在休息室对面。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Right.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Thanks!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "谢谢！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is not the gym!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这里不是健身房！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "The gym is across from the lounge.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "健身房在休息室对面。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "It is behind the lobby.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "它在大厅后面。"
+        },
+        "grammar": [
+          {
+            "form": "behind",
+            "source": "editorial",
+            "anchor": [
+              4,
+              5
+            ],
+            "explanation": {
+              "zh-CN": "behind 表示在某个地点的后面。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Right.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Right.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "对。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "See you.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "回头见。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "See you, Anna!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "回头见，安娜！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "See you.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "回头见。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "See you, Anna.",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "回头见，安娜。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is not the gym.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这里不是健身房。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is a parking garage.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这是停车库。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Hello?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "喂？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is not a gym.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这不是健身房。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "This is a rooftop.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "这里是屋顶。"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete!",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Pete?",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "皮特？"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I want to work out too!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "我也想锻炼一下！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "Join me!",
+        "speaker": "Pete",
+        "translations": {
+          "zh-CN": "跟我一起吧！"
+        },
+        "grammar": []
+      },
+      {
+        "text": "I'm good.",
+        "speaker": "Anna",
+        "translations": {
+          "zh-CN": "不用了，谢谢。"
+        },
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "Pete gives Anna directions to the gym, and she finds it after visiting several other places in the building.",
+      "translations": {
+        "zh-CN": "皮特给安娜指路，安娜找了楼里的好几个地方，最后找到了健身房。"
+      }
+    }
+  }
+]

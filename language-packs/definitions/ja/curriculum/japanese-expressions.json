@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "typologue-japanese-expressions",
+  "revision": 2,
+  "language": "ja",
+  "edition": "Edition 2",
+  "entries": [
+    {
+      "id": "conditional-moshi",
+      "form": "もし",
+      "locator": "conditional-moshi",
+      "explanation": {
+        "en": "もし introduces a hypothetical condition. The clause usually contains a conditional form such as なら or ば.",
+        "zh-CN": "「もし」引出假设条件，所在分句通常还有「なら」或「ば」等条件形式。"
+      },
+      "rule": {"kind": "sourceAlias", "context": "sentenceStart", "variants": ["もし", "もしも"]}
+    },
+    {
+      "id": "concessive-soredemo",
+      "form": "それでも",
+      "locator": "concessive-soredemo",
+      "explanation": {
+        "en": "それでも refers back to a circumstance. What follows holds despite it.",
+        "zh-CN": "「それでも」承接前文，表示即便如此，后面的情况仍然成立。"
+      },
+      "rule": {"kind": "sourceAlias", "context": "sentenceStart", "variants": ["それでも"]}
+    },
+    {
+      "id": "certainty-ni-chigainai",
+      "form": "〜に違いない",
+      "locator": "certainty-ni-chigainai",
+      "explanation": {
+        "en": "に違いない expresses a strong inference about the preceding situation.",
+        "zh-CN": "「に違いない」表示说话人对前面所说情况的强烈推断，相当于「一定是」。"
+      },
+      "rule": {"kind": "sourceAlias", "variants": ["に違いない", "にちがいない"]}
+    },
+    {
+      "id": "following-ni-shitagatte",
+      "form": "〜に従って",
+      "locator": "following-ni-shitagatte",
+      "explanation": {
+        "en": "に従って can describe acting in accordance with something or one change accompanying another.",
+        "zh-CN": "「に従って」可以表示遵照某事行动，也可以表示一种变化伴随另一种变化。"
+      },
+      "rule": {"kind": "sourceAlias", "variants": ["に従って", "にしたがって"]}
+    },
+    {
+      "id": "arigatou-gozaimasu",
+      "form": "ありがとうございます",
+      "locator": "Irodori Starter, Lesson 1, section 3",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L01.pdf#page=6",
+      "explanation": {
+        "en": "A polite set phrase for thanking someone.",
+        "zh-CN": "礼貌致谢时使用的固定表达。"
+      },
+      "rule": {"kind": "sourceAlias", "variants": ["ありがとうございます"]}
+    },
+    {
+      "id": "request-wo-kudasai",
+      "form": "〜をください",
+      "locator": "Marugoto Starter A1, Lesson 16, grammar note 2",
+      "url": "https://a1.marugotoweb.jp/en/assets/pdf/grammar/A1_note_8_16_2_en.pdf#page=1",
+      "explanation": {
+        "en": "Name the item you want, then add をください to ask for it, for example when buying something or placing an order.",
+        "zh-CN": "说出想要的物品，再加「をください」提出请求，可用于购物或点餐。"
+      },
+      "rule": {"kind": "japaneseSequence", "variants": [
+        [{"partOfSpeech": "名詞"}, {"surface": "を", "partOfSpeech": "助詞"}, {"surface": "ください", "partOfSpeech": "動詞", "conjugationForm": "命令ｉ"}],
+        [{"partOfSpeech": "名詞"}, {"surface": "を", "partOfSpeech": "助詞"}, {"surface": "下さい", "partOfSpeech": "動詞", "conjugationForm": "命令ｉ"}]
+      ]}
+    },
+    {
+      "id": "request-te-kudasai",
+      "form": "〜てください",
+      "locator": "Irodori Starter, Lesson 10, grammar note 1",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L10.pdf#page=19",
+      "explanation": {
+        "en": "Add ください to a verb's て-form to politely ask someone to do the action. Use で instead of て for verbs whose て-form ends in で.",
+        "zh-CN": "在动词的「て形」后加「ください」，可以礼貌地请对方做某事。部分动词的「て形」以「で」结尾。"
+      },
+      "rule": {"kind": "japaneseSequence", "variants": [
+        [{"partOfSpeech": "動詞"}, {"surface": "て", "partOfSpeech": "助詞"}, {"surface": "ください", "partOfSpeech": "動詞", "conjugationForm": "命令ｉ"}],
+        [{"partOfSpeech": "動詞"}, {"surface": "で", "partOfSpeech": "助詞"}, {"surface": "ください", "partOfSpeech": "動詞", "conjugationForm": "命令ｉ"}],
+        [{"partOfSpeech": "動詞"}, {"surface": "て", "partOfSpeech": "助詞"}, {"surface": "下さい", "partOfSpeech": "動詞", "conjugationForm": "命令ｉ"}],
+        [{"partOfSpeech": "動詞"}, {"surface": "で", "partOfSpeech": "助詞"}, {"surface": "下さい", "partOfSpeech": "動詞", "conjugationForm": "命令ｉ"}]
+      ]}
+    }
+  ]
+}

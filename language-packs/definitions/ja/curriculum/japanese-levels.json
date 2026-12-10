@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "id": "typologue-japanese-curriculum",
+  "revision": 1,
+  "language": "ja",
+  "scheme": "curriculum",
+  "edition": "Edition 1",
+  "levels": {
+    "foundations": {
+      "en": "Foundations",
+      "zh-CN": "基础"
+    },
+    "reading": {
+      "en": "Reading in context",
+      "zh-CN": "篇章阅读"
+    }
+  },
+  "entries": [
+    {
+      "id": "domestic-cat",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Names and animals",
+        "zh-CN": "名字与动物"
+      },
+      "locator": "names-and-animals/domestic-cat",
+      "targets": [
+        {
+          "kind": "sense",
+          "source": "jmdict",
+          "entry": "1467640:1"
+        },
+        {
+          "kind": "sense",
+          "source": "tomoshi",
+          "entry": "1467640:1"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Names and animals",
+        "zh-CN": "名字与动物"
+      },
+      "locator": "names-and-animals/name",
+      "targets": [
+        {
+          "kind": "sense",
+          "source": "jmdict",
+          "entry": "1531710:1"
+        },
+        {
+          "kind": "sense",
+          "source": "tomoshi",
+          "entry": "1531710:1"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Places",
+        "zh-CN": "地点"
+      },
+      "locator": "places/school",
+      "targets": [
+        {
+          "kind": "sense",
+          "source": "jmdict",
+          "entry": "1206730:1"
+        },
+        {
+          "kind": "sense",
+          "source": "tomoshi",
+          "entry": "1206730:1"
+        }
+      ]
+    },
+    {
+      "id": "come",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Places",
+        "zh-CN": "地点"
+      },
+      "locator": "places/come",
+      "targets": [
+        {
+          "kind": "sense",
+          "source": "jmdict",
+          "entry": "1547720:1"
+        },
+        {
+          "kind": "sense",
+          "source": "tomoshi",
+          "entry": "1547720:1"
+        }
+      ]
+    },
+    {
+      "id": "be-born",
+      "level": "reading",
+      "status": "mapped",
+      "unit": {
+        "en": "Action and narration",
+        "zh-CN": "动作与叙述"
+      },
+      "locator": "action-and-narration/be-born",
+      "targets": [
+        {
+          "kind": "sense",
+          "source": "jmdict",
+          "entry": "1378690:1"
+        },
+        {
+          "kind": "sense",
+          "source": "tomoshi",
+          "entry": "1378690:1"
+        }
+      ]
+    },
+    {
+      "id": "person",
+      "level": "reading",
+      "status": "mapped",
+      "unit": {
+        "en": "Action and narration",
+        "zh-CN": "动作与叙述"
+      },
+      "locator": "action-and-narration/person",
+      "targets": [
+        {
+          "kind": "sense",
+          "source": "jmdict",
+          "entry": "1366770:1"
+        },
+        {
+          "kind": "sense",
+          "source": "tomoshi",
+          "entry": "1366770:1"
+        }
+      ]
+    },
+    {
+      "id": "topic",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Plain and polite statements",
+        "zh-CN": "普通体与礼貌体"
+      },
+      "locator": "plain-and-polite/topic",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "@typologue-grammar",
+          "entry": "typologue-grammar:ja.topic-wa"
+        },
+        {
+          "kind": "construction",
+          "source": "irodori",
+          "entry": "は"
+        }
+      ]
+    },
+    {
+      "id": "polite-copula",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Plain and polite statements",
+        "zh-CN": "普通体与礼貌体"
+      },
+      "locator": "plain-and-polite/polite-copula",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "@typologue-grammar",
+          "entry": "typologue-grammar:ja.polite-desu"
+        }
+      ]
+    },
+    {
+      "id": "polite-verb",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Plain and polite statements",
+        "zh-CN": "普通体与礼貌体"
+      },
+      "locator": "plain-and-polite/polite-verb",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "@typologue-grammar",
+          "entry": "typologue-grammar:ja.polite-masu"
+        }
+      ]
+    },
+    {
+      "id": "written-copula",
+      "level": "reading",
+      "status": "mapped",
+      "unit": {
+        "en": "Action and narration",
+        "zh-CN": "动作与叙述"
+      },
+      "locator": "action-and-narration/written-copula",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "@typologue-grammar",
+          "entry": "typologue-grammar:ja.copula-de-aru"
+        },
+        {
+          "kind": "construction",
+          "source": "irodori",
+          "entry": "である"
+        }
+      ]
+    },
+    {
+      "id": "plain-past",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Action and narration",
+        "zh-CN": "动作与叙述"
+      },
+      "locator": "action-and-narration/plain-past",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "typologue-japanese-constructions",
+          "entry": "typologue-japanese-constructions:past-ta"
+        }
+      ]
+    },
+    {
+      "id": "verb-negation",
+      "level": "reading",
+      "status": "mapped",
+      "unit": {
+        "en": "Action and narration",
+        "zh-CN": "动作与叙述"
+      },
+      "locator": "action-and-narration/verb-negation",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "typologue-japanese-constructions",
+          "entry": "typologue-japanese-constructions:negative-nai"
+        }
+      ]
+    },
+    {
+      "id": "connective",
+      "level": "foundations",
+      "status": "mapped",
+      "unit": {
+        "en": "Connecting actions",
+        "zh-CN": "连接动作"
+      },
+      "locator": "connecting-actions/connective",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "typologue-japanese-constructions",
+          "entry": "typologue-japanese-constructions:connective-te"
+        }
+      ]
+    },
+    {
+      "id": "receiving-a-favor",
+      "level": "reading",
+      "status": "mapped",
+      "unit": {
+        "en": "Connecting actions",
+        "zh-CN": "连接动作"
+      },
+      "locator": "connecting-actions/receiving-a-favor",
+      "targets": [
+        {
+          "kind": "construction",
+          "source": "typologue-japanese-constructions",
+          "entry": "typologue-japanese-constructions:benefactive-te-kureru"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "voa-level-1-lesson-1": {
+    "file": "voa/lesson-1-conversation.mp3",
+    "url": "https://voa-audio.voanews.eu/vle/2016/02/08/49485bf8-4277-47f6-9abe-617ee2473f8c.mp3?download=1",
+    "sha256": "f9bd90edddbb8736f64fb5cb3a34ab5a27aecd6e99510977e7b820caf47c5cf7"
+  },
+  "voa-level-1-lesson-2": {
+    "file": "voa/lesson-2-conversation.mp3",
+    "url": "https://voa-audio.voanews.eu/vle/2016/02/10/56246d7b-5fa4-42d2-90b0-d403e6b46227.mp3?download=1",
+    "sha256": "e943ca83c8a0d33bb3e505ba61cfda86c31f821bd065feb414aa83788faed2db"
+  },
+  "voa-level-1-lesson-3": {
+    "file": "voa/lesson-3-conversation.mp3",
+    "url": "https://voa-audio.voanews.eu/vle/2016/02/18/a82baaf4-0a91-4d43-8ab6-78f72cef8fce.mp3?download=1",
+    "sha256": "8a1d67ab3d32f3895747dc9bed42081f4f13e16ddf0879ade7bcce3ba0a7dcdb"
+  },
+  "voa-level-1-lesson-4": {
+    "file": "voa/lesson-4-conversation.mp3",
+    "url": "https://voa-audio.voanews.eu/vle/2016/02/26/af0324f6-67c5-4c0c-ab42-abb0cd33817c_hq.mp3?download=1",
+    "sha256": "367bf49cd0bce99226bcbbcb3cad7a3f8b9a5d1b9b829dfe8486d71533ad299d"
+  },
+  "voa-level-1-lesson-5": {
+    "file": "voa/lesson-5-conversation.mp3",
+    "url": "https://voa-audio.voanews.eu/vle/2016/03/01/ab9c2944-eddc-4806-9296-290bfa8c6ff2_hq.mp3?download=1",
+    "sha256": "e6ca2de9116750b3dfe7b99a455f21bc6a84fdacc72cc9b8f5f13aaf4260fd94"
+  },
+  "voa-level-1-lesson-6": {
+    "file": "voa/lesson-6-conversation.mp3",
+    "url": "https://voa-audio.voanews.eu/vle/2016/03/10/66b63229-1dc5-40ab-886d-1f4b891adf6b_hq.mp3?download=1",
+    "sha256": "9f6c3de4e4e88ab46a7bfe9ffff275a60edfbbe1064c064ff2b3c1236db7c0f5"
+  }
+}

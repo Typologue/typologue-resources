@@ -1,0 +1,128 @@
+name: Build and Publish Typologue Language Packs
+
+on:
+  push:
+    branches: [main, draft]
+    tags: ["pack-r*"]
+  pull_request:
+    branches: [main, draft]
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "Language pack tier to build"
+        required: true
+        default: "starter"
+        type: choice
+        options:
+          - starter
+          - expanded
+          - all
+      publish_release:
+        description: "Publish built .typopack archives and SHA256SUMS to GitHub Releases"
+        required: false
+        default: false
+        type: boolean
+      release_tag:
+        description: "Release tag when publish_release is true (e.g. pack-r37)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+  PIPER_TTS_VERSION: "1.4.0"
+
+jobs:
+  verify-scripts:
+    name: Verify Pack Compiler Scripts
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout resources repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Setup Python (${{ env.PYTHON_VERSION }})
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Compile-check Python scripts and run unit tests
+        run: |
+          python3 -m py_compile scripts/*.py
+          python3 -m unittest discover -s scripts -p "test_*.py" -v
+
+  build-packs:
+    name: Build Language Packs (.typopack)
+    needs: verify-scripts
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/pack-r')
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout resources repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Install Linux pack synthesis tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            curl zstd open-jtalk open-jtalk-mecab-naist-jdic
+
+      - name: Setup Python (${{ env.PYTHON_VERSION }})
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install pinned Piper TTS runtime (${{ env.PIPER_TTS_VERSION }})
+        run: |
+          python3 -m venv "$RUNNER_TEMP/piper-runtime"
+          "$RUNNER_TEMP/piper-runtime/bin/pip" install --no-cache-dir "piper-tts==${PIPER_TTS_VERSION}"
+          echo "TYPOLOGUE_PIPER=$RUNNER_TEMP/piper-runtime/bin/piper" >> "$GITHUB_ENV"
+
+      - name: Cache fetched upstream sources
+        uses: actions/cache@v4
+        with:
+          path: language-packs/sources
+          key: typologue-pack-sources-${{ hashFiles('scripts/fetch.py', 'scripts/*.py', 'language-packs/definitions/en/curriculum/recordings.json') }}
+
+      - name: Fetch and verify pinned upstream public sources
+        run: python3 scripts/fetch.py
+
+      - name: Build and archive selected .typopack tiers
+        env:
+          INPUT_TIER: ${{ github.event_name == 'workflow_dispatch' && inputs.tier || 'all' }}
+        run: |
+          mkdir -p release-assets
+          if [ "$INPUT_TIER" = "starter" ] || [ "$INPUT_TIER" = "all" ]; then
+            python3 scripts/build_pack.py --output language-packs/builds/multilingual/starter-ci
+            python3 scripts/archive_pack.py language-packs/builds/multilingual/starter-ci release-assets/typologue-starter.typopack
+          fi
+          if [ "$INPUT_TIER" = "expanded" ] || [ "$INPUT_TIER" = "all" ]; then
+            python3 scripts/build_pack.py --full --output language-packs/builds/multilingual/expanded-ci
+            python3 scripts/archive_pack.py language-packs/builds/multilingual/expanded-ci release-assets/typologue-expanded.typopack
+          fi
+          (cd release-assets && sha256sum *.typopack > SHA256SUMS)
+          cat release-assets/SHA256SUMS
+
+      - name: Upload built .typopack artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: typologue-language-packs-${{ github.run_number }}
+          path: release-assets/*
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/pack-r') || (github.event_name == 'workflow_dispatch' && inputs.publish_release == true && inputs.release_tag != '')
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/pack-r') && github.ref_name || inputs.release_tag }}
+          generate_release_notes: true
+          files: release-assets/*

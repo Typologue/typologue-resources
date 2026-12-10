@@ -1,0 +1,109 @@
+Typologue Draft 1 third-party data
+
+The Japanese literature excerpt and the full I Am a Cat are by Natsume
+Soseki, digitized by Aozora Bunko, file 789. The Cat Office is by Kenji
+Miyazawa, also digitized by Aozora Bunko, file 464. The long works preserve
+the story text, body order, and printed ruby in separate reading fields.
+Input keys use source ruby and automatic readings based on Open JTalk and
+the NAIST Japanese Dictionary. The full source fixtures retain credits and
+bibliographic notices.
+https://www.aozora.gr.jp/cards/000148/card789.html
+https://www.aozora.gr.jp/cards/000081/card464.html
+https://www.aozora.gr.jp/guide/kijyunn.html
+
+The short greetings are cited from Irodori Starter, Lesson 1, by The
+Japan Foundation. Typologue adds sentence segmentation, translations,
+input keys and teaching notes. Irodori's terms govern its material.
+https://www.irodori.jpf.go.jp/en/about.html
+
+The English dialogue transcripts and their original conversation
+recordings are by VOA Learning English, Let's Learn English Level 1,
+Lessons 1 through 6. The pack segments the published transcripts for typing
+and adds Chinese reference material. The earlier two-line excerpt from
+Lesson 1 is also included.
+https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html
+https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html
+https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html
+https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html
+https://learningenglish.voanews.com/a/lets-learn-english-lesson-5-where-are-you/3168971.html
+https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html
+https://learningenglish.voanews.com/p/6861.html
+
+The dictionary contains Japanese and English data from JMdict by the
+Electronic Dictionary Research and Development Group (EDRDG), via
+jmdict-simplified. The Chinese glosses for Japanese are from Tomoshi
+(Y1Z), derived from JMdict. Japanese dictionary rows are distributed
+under CC BY-SA 4.0. Typologue selects senses, adapts stable source
+identifiers and restructures the data as SQLite lookup rows. JMdict
+written-form links retain the source's spelling and reading restrictions.
+https://www.edrdg.org/edrdg/licence.html
+https://www.edrdg.org/jmdict/edict_doc.html
+https://github.com/scriptin/jmdict-simplified
+https://github.com/tomoshi-app/tomoshi-dict-data
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The character reference is derived from KANJIDIC2, edition 2026-334, by
+James William Breen and the Electronic Dictionary Research and Development
+Group (EDRDG), via the jmdict-simplified release of December 1, 2026.
+Typologue indexes the source character, its accepted stroke count, Japanese
+readings and English meanings. This adaptation is distributed under
+CC BY-SA 4.0. The full licence code is included in openjlpt-license.txt.
+https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+https://www.edrdg.org/kanjidic/kanjidic2_dtdh.html
+https://www.edrdg.org/edrdg/licence.html
+https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261201004531
+
+The English to Chinese dictionary uses ECDICT by Skywind, under the MIT
+license. See ecdict-license.txt.
+https://github.com/skywind3000/ECDICT
+
+English definitions and selected lexical relations use WordNet 3.1 by
+Princeton University. See wordnet-license.txt for the full license.
+Typologue indexes the publisher's sense keys, glosses and directional
+relations and presents them as separate English dictionary evidence.
+https://wordnet.princeton.edu/
+
+Korean dictionary text comes from the Korean Basic Dictionary by the
+National Institute of Korean Language, Republic of Korea, November 2026
+JSON export (2026-11-19). Typologue selects ordinary headwords and
+their English, Simplified Chinese and Japanese equivalents and indexes
+headwords and attested inflections as SQLite rows. The source entry and
+sense IDs, textual pronunciation and part of speech are retained.
+Near-synonyms and antonyms retain the source's directional relations
+when the target can be resolved to one sense. The adapted Korean
+dictionary rows are distributed under CC BY-SA 2.0 KR.
+The compilation uses text only. Dictionary recordings, images and
+other media have their own terms.
+https://krdict.korean.go.kr/download/downloadPopup
+https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo
+https://creativecommons.org/licenses/by-sa/2.0/kr/
+
+The optional translation database adapts the Tatoeba Project sentence
+and link exports into indexed SQLite records. Author attribution
+travels with each sentence.
+https://tatoeba.org/en/terms_of_use
+
+The Japanese WAV clips are synthetic audio generated with Open JTalk
+and the Nitech Japanese Speech Database HTS voice. See
+nitech-voice-license.txt. English WAV clips were generated with Piper
+and the en_US-ljspeech-medium model. See piper-model-card.txt. The
+conversation MP3s are the publisher's original VOA recordings.
+
+The Kirkham grammar excerpt comes from Samuel Kirkham's English
+Grammar in Familiar Lectures, Project Gutenberg eBook 14070.
+Typologue adds Chinese reference material and practice annotations.
+https://www.gutenberg.org/ebooks/14070
+OpenJLPT vocabulary estimates
+OpenJLPT contributors, based on Jonathan Waller's JLPT Resources
+(https://www.tanos.co.uk/jlpt/) and matched to JMdict entries.
+Source revision: 0d1d3410bec90bd4098a7c72de820543cb4f707c
+https://github.com/evanclan/OpenJLPT/tree/0d1d3410bec90bd4098a7c72de820543cb4f707c
+License for the vocabulary mapping data: CC BY-SA 4.0 (openjlpt-license.txt).
+Typologue compiles the published spelling, reading, and level fields
+against the pinned dictionary. The adapted mappings retain that license.
+
+CMUdict American English pronunciations
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+https://github.com/cmusphinx/cmudict/tree/74790861f652b15e4ac49015a90074ad62a27690
+The pack carries the original ARPAbet phoneme sequences and cites their
+original dictionary line numbers. License terms are in cmudict-license.txt.

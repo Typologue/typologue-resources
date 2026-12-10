@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "typologue-japanese-constructions",
+  "revision": 1,
+  "language": "ja",
+  "edition": "Edition 1",
+  "entries": [
+    {
+      "id": "past-ta",
+      "form": "〜た",
+      "locator": "past-ta",
+      "explanation": {
+        "en": "The auxiliary た follows the verb to present the action as past or completed. Its voiced form is だ.",
+        "zh-CN": "助动词「た」接在动词后，表示过去或完成。部分动词后使用浊音形式「だ」。"
+      },
+      "rule": {"kind": "japaneseSequence", "variants": [
+        [{"partOfSpeech": "動詞"}, {"lemma": "た", "partOfSpeech": "助動詞", "conjugationForm": "基本形"}]
+      ]}
+    },
+    {
+      "id": "negative-nai",
+      "form": "〜ない／〜ぬ",
+      "locator": "negative-nai",
+      "explanation": {
+        "en": "An auxiliary beginning with ない or ぬ follows the negative stem of the verb. ぬ is common in older or literary writing.",
+        "zh-CN": "「ない」或「ぬ」接在动词的未然形后，构成否定。「ぬ」常见于较早的作品或书面语。"
+      },
+      "rule": {"kind": "japaneseSequence", "variants": [
+        [{"partOfSpeech": "動詞", "conjugationForm": "未然形"}, {"lemma": "ない", "partOfSpeech": "助動詞"}],
+        [{"partOfSpeech": "動詞", "conjugationForm": "未然形"}, {"lemma": "ぬ", "partOfSpeech": "助動詞"}]
+      ]}
+    },
+    {
+      "id": "connective-te",
+      "form": "〜て／〜で",
+      "locator": "connective-te",
+      "explanation": {
+        "en": "The verb's て-form connects it to a following verb or clause. Some verbs form this ending with voiced で.",
+        "zh-CN": "动词的「て形」可以连接后续动词或分句。部分动词使用浊音形式「で」。"
+      },
+      "rule": {"kind": "japaneseSequence", "variants": [
+        [{"partOfSpeech": "動詞"}, {"surface": "て", "partOfSpeech": "助詞"}],
+        [{"partOfSpeech": "動詞"}, {"surface": "で", "partOfSpeech": "助詞"}]
+      ]}
+    },
+    {
+      "id": "benefactive-te-kureru",
+      "form": "〜てくれる",
+      "locator": "benefactive-te-kureru",
+      "explanation": {
+        "en": "A verb in the て-form followed by くれる presents someone else's action as a favor to the speaker or someone close to them.",
+        "zh-CN": "动词的「て形」后接「くれる」，表示对方的行为惠及说话者或与说话者关系密切的人。"
+      },
+      "rule": {"kind": "japaneseSequence", "variants": [
+        [{"partOfSpeech": "動詞"}, {"surface": "て", "partOfSpeech": "助詞"}, {"lemma": "くれる", "partOfSpeech": "動詞"}],
+        [{"partOfSpeech": "動詞"}, {"surface": "で", "partOfSpeech": "助詞"}, {"lemma": "くれる", "partOfSpeech": "動詞"}]
+      ]}
+    }
+  ]
+}

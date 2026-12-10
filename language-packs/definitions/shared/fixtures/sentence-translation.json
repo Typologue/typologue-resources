@@ -1,0 +1,19 @@
+{
+  "ja-en": [
+    {"id": "negation", "text": "田中さんは駅に行きませんでした。", "check": "Tanaka did not go to the station."},
+    {"id": "quantity", "text": "注文した本は三冊です。", "check": "The order was for three books."},
+    {"id": "scope", "text": "美咲さんは図書館で二冊借り、学校では一冊も借りませんでした。", "check": "Misaki borrowed two books at the library and none at school."},
+    {"id": "frozen-summary", "text": "田中さんは駅に行かなかったが、注文した三冊の本を三冊借りた。", "check": "Tanaka did not go to the station and borrowed all three books that had been ordered."}
+  ],
+  "en-zh-CN": [
+    {"id": "negation", "text": "Mina did not go to the station.", "check": "Preserve Mina, the station, and the negated visit."},
+    {"id": "quantity", "text": "I ordered thirteen books.", "check": "The speaker ordered thirteen books."},
+    {"id": "scope", "text": "At the library, Priya borrowed two books and she borrowed none at school.", "check": "Preserve Priya and distinguish two books borrowed at the library from none borrowed at school."},
+    {"id": "frozen-summary", "text": "Mina did not go to the station, I ordered thirteen books, and Priya borrowed two books at the library and none at school.", "check": "Preserve both names, Mina's negated visit, the order of thirteen books, and Priya's two versus zero loans."}
+  ],
+  "ko-en": [
+    {"id": "negation", "text": "민아는 역에 가지 않았습니다.", "check": "Mina did not go to the station."},
+    {"id": "quantity", "text": "주문한 책은 열세 권입니다.", "check": "The order was for thirteen books."},
+    {"id": "scope", "text": "지수는 도서관에서 책 두 권을 빌렸지만 학교에서는 한 권도 빌리지 않았습니다.", "check": "Jisu borrowed two books at the library and none at school."}
+  ]
+}

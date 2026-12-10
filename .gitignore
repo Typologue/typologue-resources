@@ -1,0 +1,7 @@
+language-packs/sources/
+language-packs/builds/
+language-models/
+translation-models/*/
+speech-models/*/
+**/__pycache__/
+*.tmp

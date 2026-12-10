@@ -1,0 +1,256 @@
+[
+  {
+    "id": "japanese-cafe-tea",
+    "revision": 1,
+    "target": "ja",
+    "title": "お茶をください",
+    "author": "Typologue",
+    "source": "typologue-ja-cafe-dialogue",
+    "level": "A1",
+    "sentences": [
+      {
+        "text": "いらっしゃいませ。",
+        "speaker": "店員",
+        "units": [
+          {"text": "いらっしゃいませ", "keys": ["irasshaimase", "irassyaimase"], "romaji": "irasshaimase"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Welcome.", "zh-CN": "欢迎光临。"},
+        "grammar": []
+      },
+      {
+        "text": "すみません、温かいお茶を一つください。",
+        "speaker": "客",
+        "units": [
+          {"text": "すみません", "keys": ["sumimasen"], "romaji": "sumimasen"},
+          {"text": "、"},
+          {"text": "温かい", "reading": "あたたかい", "keys": ["atatakai"], "romaji": "atatakai"},
+          {"text": "お茶", "reading": "おちゃ", "keys": ["ocha", "otya"], "romaji": "ocha"},
+          {"text": "を", "pronunciation": "o", "keys": ["wo", "o"], "romaji": "wo"},
+          {"text": "一つ", "reading": "ひとつ", "keys": ["hitotsu", "hitotu"], "romaji": "hitotsu"},
+          {"text": "ください", "keys": ["kudasai"], "romaji": "kudasai"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Excuse me, one hot tea, please.", "zh-CN": "您好，请给我一杯热茶。"},
+        "grammar": [
+          {
+            "form": "を一つください",
+            "source": "editorial",
+            "anchor": [4, 7],
+            "explanation": {
+              "en": "The customer names the tea, marks it with を, then orders one serving with 一つください.",
+              "zh-CN": "客人用 を 标记要点的茶，再用 一つください 表示要一份。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "温かいお茶ですね。",
+        "speaker": "店員",
+        "units": [
+          {"text": "温かい", "reading": "あたたかい", "keys": ["atatakai"], "romaji": "atatakai"},
+          {"text": "お茶", "reading": "おちゃ", "keys": ["ocha", "otya"], "romaji": "ocha"},
+          {"text": "です", "keys": ["desu"], "romaji": "desu"},
+          {"text": "ね", "keys": ["ne"], "romaji": "ne"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Hot tea, right?", "zh-CN": "您点的是热茶，对吧？"},
+        "grammar": []
+      },
+      {
+        "text": "店内でお召し上がりですか。",
+        "speaker": "店員",
+        "units": [
+          {"text": "店内", "reading": "てんない", "keys": ["tennai", "tennnai"], "romaji": "tennai"},
+          {"text": "で", "keys": ["de"], "romaji": "de"},
+          {"text": "お召し上がり", "reading": "おめしあがり", "keys": ["omeshiagari", "omesiagari"], "romaji": "omeshiagari"},
+          {"text": "です", "keys": ["desu"], "romaji": "desu"},
+          {"text": "か", "keys": ["ka"], "romaji": "ka"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Will you be having it here?", "zh-CN": "您在店里喝吗？"},
+        "grammar": [
+          {
+            "form": "お召し上がり",
+            "source": "editorial",
+            "anchor": [2, 3],
+            "explanation": {
+              "en": "The clerk uses this honorific to ask where the customer will drink their tea.",
+              "zh-CN": "店员用这个尊敬语询问客人在哪里喝茶。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "はい、ここで飲みます。",
+        "speaker": "客",
+        "units": [
+          {"text": "はい", "keys": ["hai"], "romaji": "hai"},
+          {"text": "、"},
+          {"text": "ここ", "keys": ["koko"], "romaji": "koko"},
+          {"text": "で", "keys": ["de"], "romaji": "de"},
+          {"text": "飲みます", "reading": "のみます", "keys": ["nomimasu"], "romaji": "nomimasu"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Yes, I'll drink it here.", "zh-CN": "是的，我在这儿喝。"},
+        "grammar": []
+      },
+      {
+        "text": "かしこまりました。",
+        "speaker": "店員",
+        "units": [
+          {"text": "かしこまりました", "keys": ["kashikomarimashita", "kasikomarimasita"], "romaji": "kashikomarimashita"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Certainly.", "zh-CN": "好的。"},
+        "grammar": []
+      },
+      {
+        "text": "少々お待ちください。",
+        "speaker": "店員",
+        "units": [
+          {"text": "少々", "reading": "しょうしょう", "keys": ["shoushou", "syousyou"], "romaji": "shoushou"},
+          {"text": "お待ち", "reading": "おまち", "keys": ["omachi", "omati"], "romaji": "omachi"},
+          {"text": "ください", "keys": ["kudasai"], "romaji": "kudasai"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Please wait a moment.", "zh-CN": "请稍等。"},
+        "grammar": []
+      },
+      {
+        "text": "ありがとうございます。",
+        "speaker": "客",
+        "units": [
+          {"text": "ありがとう", "keys": ["arigatou"], "romaji": "arigatou"},
+          {"text": "ございます", "keys": ["gozaimasu"], "romaji": "gozaimasu"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Thank you.", "zh-CN": "谢谢。"},
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "客が温かいお茶を一つ注文し、店内で飲むと伝えます。",
+      "translations": {"en": "A customer orders one hot tea and says they will drink it at the café.", "zh-CN": "客人点了一杯热茶，并告诉店员要在店里喝。"}
+    }
+  },
+  {
+    "id": "japanese-cafe-coffee",
+    "revision": 1,
+    "target": "ja",
+    "title": "持ち帰りでお願いします",
+    "author": "Typologue",
+    "source": "typologue-ja-cafe-dialogue",
+    "level": "A1",
+    "sentences": [
+      {
+        "text": "いらっしゃいませ。",
+        "speaker": "店員",
+        "units": [
+          {"text": "いらっしゃいませ", "keys": ["irasshaimase", "irassyaimase"], "romaji": "irasshaimase"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Welcome.", "zh-CN": "欢迎光临。"},
+        "grammar": []
+      },
+      {
+        "text": "アイスコーヒーを二つお願いします。",
+        "speaker": "客",
+        "units": [
+          {"text": "アイスコーヒー", "reading": "あいすこーひー", "keys": ["aisuko-hi-", "aisukoohii"], "romaji": "aisuko-hi-"},
+          {"text": "を", "pronunciation": "o", "keys": ["wo", "o"], "romaji": "wo"},
+          {"text": "二つ", "reading": "ふたつ", "keys": ["futatsu", "hutatu"], "romaji": "futatsu"},
+          {"text": "お願い", "reading": "おねがい", "keys": ["onegai"], "romaji": "onegai"},
+          {"text": "します", "keys": ["shimasu", "simasu"], "romaji": "shimasu"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Two iced coffees, please.", "zh-CN": "请给我两杯冰咖啡。"},
+        "grammar": [
+          {
+            "form": "二つお願いします",
+            "source": "editorial",
+            "anchor": [2, 5],
+            "explanation": {
+              "en": "The customer uses 二つ for two servings and closes the order with the polite お願いします.",
+              "zh-CN": "客人用 二つ 说明要两份，再用 お願いします 礼貌地提出请求。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "お持ち帰りですか。",
+        "speaker": "店員",
+        "units": [
+          {"text": "お持ち帰り", "reading": "おもちかえり", "keys": ["omochikaeri", "omotikaeri"], "romaji": "omochikaeri"},
+          {"text": "です", "keys": ["desu"], "romaji": "desu"},
+          {"text": "か", "keys": ["ka"], "romaji": "ka"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Is that to go?", "zh-CN": "您要打包带走吗？"},
+        "grammar": []
+      },
+      {
+        "text": "はい、持ち帰りでお願いします。",
+        "speaker": "客",
+        "units": [
+          {"text": "はい", "keys": ["hai"], "romaji": "hai"},
+          {"text": "、"},
+          {"text": "持ち帰り", "reading": "もちかえり", "keys": ["mochikaeri", "motikaeri"], "romaji": "mochikaeri"},
+          {"text": "で", "keys": ["de"], "romaji": "de"},
+          {"text": "お願い", "reading": "おねがい", "keys": ["onegai"], "romaji": "onegai"},
+          {"text": "します", "keys": ["shimasu", "simasu"], "romaji": "shimasu"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Yes, to go, please.", "zh-CN": "是的，请帮我打包。"},
+        "grammar": [
+          {
+            "form": "でお願いします",
+            "source": "editorial",
+            "anchor": [3, 6],
+            "explanation": {
+              "en": "Here で marks the takeaway option the customer chooses with お願いします.",
+              "zh-CN": "这里的 で 标出客人选的打包方式，后接 お願いします 礼貌地确认。"
+            }
+          }
+        ]
+      },
+      {
+        "text": "かしこまりました。",
+        "speaker": "店員",
+        "units": [
+          {"text": "かしこまりました", "keys": ["kashikomarimashita", "kasikomarimasita"], "romaji": "kashikomarimashita"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Certainly.", "zh-CN": "好的。"},
+        "grammar": []
+      },
+      {
+        "text": "少々お待ちください。",
+        "speaker": "店員",
+        "units": [
+          {"text": "少々", "reading": "しょうしょう", "keys": ["shoushou", "syousyou"], "romaji": "shoushou"},
+          {"text": "お待ち", "reading": "おまち", "keys": ["omachi", "omati"], "romaji": "omachi"},
+          {"text": "ください", "keys": ["kudasai"], "romaji": "kudasai"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Please wait a moment.", "zh-CN": "请稍等。"},
+        "grammar": []
+      },
+      {
+        "text": "ありがとうございます。",
+        "speaker": "客",
+        "units": [
+          {"text": "ありがとう", "keys": ["arigatou"], "romaji": "arigatou"},
+          {"text": "ございます", "keys": ["gozaimasu"], "romaji": "gozaimasu"},
+          {"text": "。"}
+        ],
+        "translations": {"en": "Thank you.", "zh-CN": "谢谢。"},
+        "grammar": []
+      }
+    ],
+    "summary": {
+      "text": "客がアイスコーヒーを二つ注文し、持ち帰りを選びます。",
+      "translations": {"en": "A customer orders two iced coffees and chooses to take them away.", "zh-CN": "客人点了两杯冰咖啡，并选择打包带走。"}
+    }
+  }
+]
