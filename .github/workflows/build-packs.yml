@@ -1,4 +1,4 @@
-name: Build and Publish Typologue Language Packs
+name: Build and Publish Typologue Language and Corpus Packs
 
 on:
   push:
@@ -8,22 +8,32 @@ on:
     branches: [main, draft]
   workflow_dispatch:
     inputs:
-      tier:
-        description: "Language pack tier to build"
+      language:
+        description: "Language to build (or all)"
         required: true
-        default: "starter"
+        default: "all"
         type: choice
         options:
-          - starter
-          - expanded
           - all
+          - ja
+          - en
+          - ko
+      kind:
+        description: "Pack kind to build (language, corpus, or all)"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - language
+          - corpus
       publish_release:
         description: "Publish built .typopack archives, LFS models, and SHA256SUMS to GitHub Releases"
         required: false
         default: false
         type: boolean
       release_tag:
-        description: "Release tag when publish_release is true (e.g. v0.1.0 or pack-r37)"
+        description: "Release tag when publish_release is true (e.g. v0.2.0)"
         required: false
         default: ""
         type: string
@@ -61,7 +71,7 @@ jobs:
           python3 -m unittest discover -s scripts -p "test_*.py" -v
 
   build-packs:
-    name: Build Language Packs (.typopack) and Release Assets
+    name: Build Per-Language Packs (.typopack) and Release Assets
     needs: verify-scripts
     if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')
     runs-on: ubuntu-22.04
@@ -100,23 +110,34 @@ jobs:
       - name: Fetch and verify pinned upstream public sources
         run: python3 scripts/fetch.py
 
-      - name: Build and archive selected .typopack tiers and stage LFS models
+      - name: Build and archive per-language .typopack files and stage LFS models
         env:
-          INPUT_TIER: ${{ github.event_name == 'workflow_dispatch' && inputs.tier || 'all' }}
+          INPUT_LANG: ${{ github.event_name == 'workflow_dispatch' && inputs.language || 'all' }}
+          INPUT_KIND: ${{ github.event_name == 'workflow_dispatch' && inputs.kind || 'all' }}
         run: |
           mkdir -p release-assets
-          if [ "$INPUT_TIER" = "starter" ] || [ "$INPUT_TIER" = "all" ]; then
-            python3 scripts/build_pack.py --output language-packs/builds/multilingual/starter-ci
-            python3 scripts/archive_pack.py language-packs/builds/multilingual/starter-ci release-assets/typologue-starter.typopack
+          if [ "$INPUT_LANG" = "all" ]; then
+            LANGS=(ja en ko)
+          else
+            LANGS=("$INPUT_LANG")
           fi
-          if [ "$INPUT_TIER" = "expanded" ] || [ "$INPUT_TIER" = "all" ]; then
-            REUSE_FLAG=()
-            if [ -d language-packs/builds/multilingual/starter-ci ]; then
-              REUSE_FLAG=(--reuse-voices-from language-packs/builds/multilingual/starter-ci)
-            fi
-            python3 scripts/build_pack.py --full "${REUSE_FLAG[@]}" --output language-packs/builds/multilingual/expanded-ci
-            python3 scripts/archive_pack.py language-packs/builds/multilingual/expanded-ci release-assets/typologue-expanded.typopack
+          if [ "$INPUT_KIND" = "all" ]; then
+            KINDS=(language corpus)
+          else
+            KINDS=("$INPUT_KIND")
           fi
+          for lang in "${LANGS[@]}"; do
+            for kind in "${KINDS[@]}"; do
+              if [ "$kind" = "language" ]; then
+                pack_id="typologue-lang-${lang}"
+              else
+                pack_id="typologue-corpus-${lang}"
+              fi
+              out_dir="language-packs/builds/${lang}/${pack_id}-ci"
+              python3 scripts/build_pack.py --lang "$lang" --kind "$kind" --output "$out_dir"
+              python3 scripts/archive_pack.py "$out_dir" "release-assets/${pack_id}.typopack"
+            done
+          done
           for model in translation-models/*/*.tar speech-models/*/*.tar; do
             if [ -f "$model" ]; then
               cp -v "$model" "release-assets/$(basename "$model")"

@@ -1,0 +1,134 @@
+{
+  "language": "en",
+  "tracks": [
+    {
+      "id": "en-zh-CN",
+      "target": "en",
+      "reference": "zh-CN"
+    }
+  ],
+  "lessonSequences": [
+    [
+      "voa-level-1-lesson-1",
+      "voa-level-1-lesson-2",
+      "voa-level-1-lesson-3",
+      "voa-level-1-lesson-4",
+      "voa-level-1-lesson-5",
+      "voa-level-1-lesson-6"
+    ]
+  ],
+  "lessons": [
+    {
+      "id": "voa-welcome",
+      "revision": 1,
+      "target": "en",
+      "title": "Welcome!",
+      "author": "VOA Learning English",
+      "source": "voa-lesson-1",
+      "level": "Beginner",
+      "sentences": [
+        {
+          "text": "I am Pete.",
+          "speaker": "Pete",
+          "translations": {
+            "zh-CN": "我是皮特。"
+          },
+          "grammar": [
+            {
+              "form": "I + am + name",
+              "source": "voa-lesson-1",
+              "anchor": [
+                0,
+                5
+              ],
+              "explanation": {
+                "zh-CN": "主语是 I 时，be 动词用 am。后面接名字可以介绍自己。"
+              }
+            }
+          ]
+        },
+        {
+          "text": "Nice to meet you.",
+          "speaker": "Anna",
+          "translations": {
+            "zh-CN": "很高兴认识你。"
+          },
+          "grammar": [
+            {
+              "form": "Nice to meet you",
+              "source": "voa-lesson-1",
+              "anchor": [
+                0,
+                7
+              ],
+              "explanation": {
+                "zh-CN": "这是初次见面常用的问候语。to meet you 表示让说话人感到高兴的事情。"
+              }
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "text": "Pete introduces himself, and Anna says she is pleased to meet him.",
+        "translations": {
+          "zh-CN": "皮特介绍了自己，安娜表示很高兴认识他。"
+        }
+      }
+    },
+    {
+      "id": "kirkham-grammar",
+      "revision": 1,
+      "target": "en",
+      "title": "English Grammar in Familiar Lectures",
+      "author": "Samuel Kirkham",
+      "source": "gutenberg-grammar",
+      "level": "Literature",
+      "sentences": [
+        {
+          "text": "GRAMMAR is the science of language.",
+          "translations": {
+            "zh-CN": "语法是研究语言的学问。"
+          },
+          "grammar": [
+            {
+              "form": "Subject + is + noun phrase",
+              "source": "gutenberg-grammar",
+              "anchor": [
+                0,
+                11
+              ],
+              "explanation": {
+                "zh-CN": "is 连接主语 GRAMMAR 与表语 the science of language。of language 修饰 science。"
+              }
+            }
+          ]
+        },
+        {
+          "text": "Grammar may be divided into two species, universal and particular.",
+          "translations": {
+            "zh-CN": "语法可以分为两类：普遍语法和特殊语法。"
+          },
+          "grammar": [
+            {
+              "form": "may be divided into",
+              "source": "gutenberg-grammar",
+              "anchor": [
+                2,
+                11
+              ],
+              "explanation": {
+                "zh-CN": "may 表示可能，be divided 构成被动语态，into 引出分类结果。"
+              }
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "text": "The passage defines grammar and divides it into two kinds.",
+        "translations": {
+          "zh-CN": "这一段给出语法的定义，并将语法分成两类。"
+        }
+      }
+    }
+  ]
+}

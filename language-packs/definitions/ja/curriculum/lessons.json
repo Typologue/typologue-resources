@@ -1,0 +1,325 @@
+{
+  "language": "ja",
+  "tracks": [
+    {
+      "id": "ja-zh-CN",
+      "target": "ja",
+      "reference": "zh-CN"
+    },
+    {
+      "id": "ja-en",
+      "target": "ja",
+      "reference": "en"
+    }
+  ],
+  "lessonSequences": [
+    [
+      "japanese-cafe-tea",
+      "japanese-cafe-coffee"
+    ]
+  ],
+  "lessons": [
+    {
+      "id": "soseki-cat-opening",
+      "revision": 1,
+      "target": "ja",
+      "title": "吾輩は猫である",
+      "author": "夏目漱石",
+      "source": "aozora",
+      "level": "Literature",
+      "sentences": [
+        {
+          "text": "吾輩は猫である。",
+          "units": [
+            {
+              "text": "吾輩",
+              "reading": "わがはい",
+              "keys": [
+                "wagahai"
+              ],
+              "gloss": {
+                "en": "I (affected or self-important)",
+                "zh-CN": "吾辈；我（语气自负）"
+              },
+              "romaji": "wa ga ha i"
+            },
+            {
+              "text": "は",
+              "keys": [
+                "ha"
+              ],
+              "gloss": {
+                "en": "topic marker",
+                "zh-CN": "提示主题的助词"
+              },
+              "romaji": "ha",
+              "pronunciation": "wa"
+            },
+            {
+              "text": "猫",
+              "reading": "ねこ",
+              "keys": [
+                "neko"
+              ],
+              "gloss": {
+                "en": "cat",
+                "zh-CN": "猫"
+              },
+              "glossSenses": {
+                "en": {
+                  "source": "jmdict",
+                  "entry": "1467640:1"
+                },
+                "zh-CN": {
+                  "source": "tomoshi",
+                  "entry": "1467640:1"
+                }
+              },
+              "romaji": "neko"
+            },
+            {
+              "text": "である",
+              "keys": [
+                "dearu"
+              ],
+              "gloss": {
+                "en": "to be (plain literary copula)",
+                "zh-CN": "是（书面语判断形式）"
+              },
+              "romaji": "dearu"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "en": "I am a cat.",
+            "zh-CN": "我是一只猫。"
+          },
+          "grammar": [
+            {
+              "form": "は",
+              "source": "irodori",
+              "anchor": [
+                1,
+                2
+              ],
+              "explanation": {
+                "en": "Marks the topic and is pronounced wa.",
+                "zh-CN": "提示谈论的主题，读作 wa。"
+              }
+            },
+            {
+              "form": "である",
+              "source": "irodori",
+              "anchor": [
+                3,
+                4
+              ],
+              "explanation": {
+                "en": "The plain literary copula, corresponding to polite です.",
+                "zh-CN": "书面语的普通体判断形式，对应礼貌体的 です。"
+              }
+            }
+          ]
+        },
+        {
+          "text": "名前はまだ無い。",
+          "units": [
+            {
+              "text": "名前",
+              "reading": "なまえ",
+              "keys": [
+                "namae"
+              ],
+              "gloss": {
+                "en": "name",
+                "zh-CN": "名字"
+              },
+              "glossSenses": {
+                "en": {
+                  "source": "jmdict",
+                  "entry": "1531710:1"
+                },
+                "zh-CN": {
+                  "source": "tomoshi",
+                  "entry": "1531710:1"
+                }
+              },
+              "romaji": "namae"
+            },
+            {
+              "text": "は",
+              "keys": [
+                "ha"
+              ],
+              "gloss": {
+                "en": "topic marker",
+                "zh-CN": "提示主题的助词"
+              },
+              "romaji": "ha",
+              "pronunciation": "wa"
+            },
+            {
+              "text": "まだ",
+              "keys": [
+                "mada"
+              ],
+              "gloss": {
+                "en": "yet; still",
+                "zh-CN": "还；尚"
+              },
+              "romaji": "mada"
+            },
+            {
+              "text": "無い",
+              "reading": "ない",
+              "keys": [
+                "nai"
+              ],
+              "gloss": {
+                "en": "there is no; have no",
+                "zh-CN": "不存在；没有"
+              },
+              "romaji": "nai"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "en": "I have no name yet.",
+            "zh-CN": "还没有名字。"
+          },
+          "grammar": [
+            {
+              "form": "まだ + negative",
+              "source": "irodori",
+              "anchor": [
+                2,
+                4
+              ],
+              "explanation": {
+                "en": "With a negative expression, まだ indicates something has yet to happen or become true.",
+                "zh-CN": "まだ 与否定形式搭配，表示事情尚未发生或状态尚未成立。"
+              }
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "text": "名前のない猫が自分を紹介する。",
+        "translations": {
+          "zh-CN": "一只还没有名字的猫介绍了自己。",
+          "en": "A nameless cat introduces itself."
+        }
+      }
+    },
+    {
+      "id": "irodori-greetings",
+      "revision": 1,
+      "target": "ja",
+      "title": "おはようございます",
+      "author": "The Japan Foundation",
+      "source": "irodori-lesson-1",
+      "level": "A1",
+      "sentences": [
+        {
+          "text": "おはようございます。",
+          "units": [
+            {
+              "text": "おはよう",
+              "keys": [
+                "ohayou"
+              ],
+              "gloss": {
+                "en": "good morning",
+                "zh-CN": "早上好"
+              },
+              "romaji": "ohayou"
+            },
+            {
+              "text": "ございます",
+              "keys": [
+                "gozaimasu"
+              ],
+              "gloss": {
+                "en": "polite ending used in this greeting",
+                "zh-CN": "这个问候语里的礼貌表达"
+              },
+              "romaji": "gozaimasu"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "en": "Good morning.",
+            "zh-CN": "早上好。"
+          },
+          "grammar": [
+            {
+              "form": "おはようございます",
+              "source": "irodori-lesson-1",
+              "anchor": [
+                0,
+                2
+              ],
+              "explanation": {
+                "en": "Use the full greeting in a polite interaction. おはよう is the informal version.",
+                "zh-CN": "完整说法适用于需要礼貌的场合。おはよう 是较随意的说法。"
+              }
+            }
+          ]
+        },
+        {
+          "text": "こんにちは。",
+          "units": [
+            {
+              "text": "こんにちは",
+              "keys": [
+                "konnichiwa",
+                "konnitiwa",
+                "konnichiha",
+                "konnitiha"
+              ],
+              "gloss": {
+                "en": "hello; good afternoon",
+                "zh-CN": "你好；下午好"
+              },
+              "romaji": "konnichiwa"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "en": "Hello.",
+            "zh-CN": "你好。"
+          },
+          "grammar": [
+            {
+              "form": "こんにちは",
+              "source": "irodori-lesson-1",
+              "anchor": [
+                0,
+                1
+              ],
+              "explanation": {
+                "en": "In this daytime greeting, the final は is pronounced wa.",
+                "zh-CN": "这个白天的问候语末尾写作 は，读作 wa。"
+              }
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "text": "朝と昼のあいさつを練習する。",
+        "translations": {
+          "zh-CN": "练习早上和白天见面时的问候。",
+          "en": "Practice greetings for the morning and daytime."
+        }
+      }
+    }
+  ]
+}
