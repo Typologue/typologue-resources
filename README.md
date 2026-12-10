@@ -10,12 +10,12 @@ The top level maps 1-to-1 to the four external resource kinds imported by `app` 
 | --- | --- | --- |
 | `language-packs/` | `LanguagePack` (`.typopack`) | • `definitions/{ja,en,ko,shared}/`: tracked curriculum, grammar, romaji, KanjiVG, literary corpus, fonts, notices<br>• `sources/{ja,en,ko,shared}/`: fetched upstream public dictionary & audio archives (local/cached)<br>• `builds/{multilingual,ja,en,ko}/`: compiled language packs (`starter-r37`, `expanded-r37`, single-language packs) |
 | `language-models/` | `LanguageModel` (`.tar` / `.gguf`) | Local quantized LLM weights (`qwen2.5-0.5b/`, `qwen2.5-1.5b/`, `qwen3-4b-instruct-2507/`) |
-| `translation-models/` | `TranslationModel` (`.tar`) | Dedicated offline CTranslate2 + SentencePiece models grouped by direction (`ja-en/`, `en-zh-CN/`, etc.) |
-| `speech-models/` | `SpeechModel` (`.tar`) | Offline Sherpa-ONNX neural TTS voice packs grouped by language (`ja/`, `en/`, `ko/`) |
-| `scripts/` | Build & archive tooling | `fetch.py`, `build_pack.py`, `archive_pack.py`, `build_korean_exchange.py`, and parser modules |
+| `translation-models/` | `TranslationModel` (`.tar`) | Git LFS-tracked INT8 CTranslate2 + SentencePiece models grouped by direction (`ja-en/`, `en-zh-CN/`, `ko-en/`) with `SHA256SUMS` and `README.md` |
+| `speech-models/` | `SpeechModel` (`.tar`) | Git LFS-tracked Sherpa-ONNX VITS neural TTS voice packs grouped by language (`en/`, `ko/`) with `SHA256SUMS` and `README.md` |
+| `scripts/` | Build & archive tooling | `fetch.py`, `build_pack.py`, `archive_pack.py`, `build_korean_exchange.py`, `build_translation_models.py`, `build_speech_models.py`, `ctranslate2_sentence.py`, and parser modules |
 | `.github/workflows/build-packs.yml` | CI & Releases | Runs script unit tests on PR/push; builds verified `.typopack` archives + `SHA256SUMS` and publishes to GitHub Releases on `pack-r*` tags or manual dispatch |
 
-The local `language-packs/sources/`, `language-packs/builds/`, `language-models/`, `translation-models/*/`, and `speech-models/*/` directories are Git-ignored by default for local builds, while `.gitattributes` defines wildcard and file-extension Git LFS tracking rules for committed binary archives and static corpora. The tracked definitions, compiler scripts, source registry, and notices reproduce the verified language packs.
+The local `language-packs/sources/`, `language-packs/builds/`, and `language-models/` directories remain Git-ignored for local builds and multi-GB LLM weights, while `translation-models/` and `speech-models/` commit verified, ready-to-import `.tar` archives via Git LFS (configured by wildcard and file-extension rules in `.gitattributes`). The tracked definitions, compiler scripts, source registry, and notices reproduce all language packs and model archives deterministically.
 
 | Data | Source and use |
 | --- | --- |
