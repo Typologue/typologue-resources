@@ -143,16 +143,7 @@ jobs:
               cp -v "$model" "release-assets/$(basename "$model")"
             fi
           done
-          # Stage GGUF language models that fit within GitHub Releases' 2 GiB per-asset limit
-          # (larger models such as Qwen3-4B are downloaded directly via Hugging Face / ModelScope).
-          for gguf in \
-            language-models/qwen2.5-0.5b/qwen2.5-0.5b-instruct-q4_k_m.gguf \
-            language-models/qwen2.5-1.5b/qwen2.5-1.5b-instruct-q4_k_m.gguf; do
-            if [ -f "$gguf" ]; then
-              cp -v "$gguf" "release-assets/$(basename "$gguf")"
-            fi
-          done
-          (cd release-assets && sha256sum *.typopack *.tar *.gguf > SHA256SUMS)
+          (cd release-assets && sha256sum *.typopack *.tar > SHA256SUMS)
           cat release-assets/SHA256SUMS
 
       - name: Upload built release artifacts
