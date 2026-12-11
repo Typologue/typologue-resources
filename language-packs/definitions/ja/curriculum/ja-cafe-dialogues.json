@@ -22,7 +22,7 @@
         "text": "すみません、温かいお茶を一つください。",
         "speaker": "客",
         "units": [
-          {"text": "すみません", "keys": ["sumimasen"], "romaji": "sumimasen"},
+          {"text": "すみません", "keys": ["sumimasenn"], "romaji": "sumimasen"},
           {"text": "、"},
           {"text": "温かい", "reading": "あたたかい", "keys": ["atatakai"], "romaji": "atatakai"},
           {"text": "お茶", "reading": "おちゃ", "keys": ["ocha", "otya"], "romaji": "ocha"},
@@ -61,7 +61,7 @@
         "text": "店内でお召し上がりですか。",
         "speaker": "店員",
         "units": [
-          {"text": "店内", "reading": "てんない", "keys": ["tennai", "tennnai"], "romaji": "tennai"},
+          {"text": "店内", "reading": "てんない", "keys": ["tennnai", "tennai"], "romaji": "tennai"},
           {"text": "で", "keys": ["de"], "romaji": "de"},
           {"text": "お召し上がり", "reading": "おめしあがり", "keys": ["omeshiagari", "omesiagari"], "romaji": "omeshiagari"},
           {"text": "です", "keys": ["desu"], "romaji": "desu"},
